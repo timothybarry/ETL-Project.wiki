@@ -1,5 +1,5 @@
 Table_4_Heterozygosity_85_breeds.csv
-Request more info
+
 COLUMN NAME
 TYPE
 DESCRIPTION
